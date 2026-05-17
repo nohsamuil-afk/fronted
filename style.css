@@ -1,0 +1,216 @@
+header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+select {
+    border: none;
+    font-family:cursive;
+    font-style: italic;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.github {
+    width: 20px;
+    border-radius:100% ;
+}
+
+.gitb {
+    align-items: center;
+    background-color: black;
+    color:white;
+    padding: 10px;
+    border-radius:50px;
+    padding-top:2px;
+    padding-bottom:5px;
+
+    
+}
+
+
+.left {
+    width: 200px;
+    height: 30px;
+}
+
+
+.right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+main {
+    display: flex;
+    width: 800px;
+    /* margin: auto; */
+    margin-top:50px ;
+    margin-left: 380px;
+
+}
+
+
+.home {
+    width: 400px;
+    height: 450px;
+    margin-left: 100px;
+}
+
+
+.front {
+    width: 500px;
+    margin-left: -130px;
+}
+
+
+h1 {
+    font-size: 40px;
+    color: rgb(69, 69, 249);
+}
+
+.p {
+    font-size: 17px;
+    color: gray;
+    
+}
+
+
+.build {
+    border-radius: 50px;
+    padding: 10px;
+    background-color: rgb(195, 42, 42);
+    align-items: center;
+    color:white;
+    padding: 10px;
+    border-radius:50px;
+    padding-top:2px;
+    padding-bottom:5px;
+    border: none;
+
+    
+
+}
+
+.github2 {
+    width: 20px;
+    border-radius: 100%;
+}
+
+
+.browse{
+    margin-left: 15px;
+    font-style: italic;
+    border-radius:10px;
+    border:1px solid gray;
+    padding: 10px;
+    border-radius: 50px;
+    padding-bottom: 7px;
+    padding-top: 7px;
+}
+
+.b {
+    font-style: italic;
+    
+}
+
+
+.cart {
+    width: 1000px;
+    background:rgb(69, 69, 229);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 10px;
+    border-radius: 10px;
+    padding-bottom:5px ;
+    margin-top: 30px;
+    margin-left: 200px;
+}
+
+
+.pro {
+    width: 200px;
+    padding: 10px;
+    border-radius: 50px;
+    background-color: white;
+    color: blue;
+    font-weight:600 ;
+    border: none;
+
+}
+
+.ai {
+    display: flex;
+    flex-direction: column;
+}
+
+.get {
+    font-weight: 600;
+    font-size:20px;
+}
+
+@media (max-width:768px) {
+    header {
+        width: 425px;
+    }
+    .a {
+        display: none;
+    }
+    a {
+        display: none;
+    }
+
+    main {
+        margin: none;
+        margin-left:150px;
+        margin-top: none;
+        display: block;
+    }
+    h1 {
+        font-size: 180%;
+    }
+    .butty {
+        display: flex;
+
+    }
+    .home {
+        margin-left: -135px;
+        margin-top: 10px;
+        width: 300px;
+        height: 290px;
+    }
+
+    .p{
+        font-size:13px;
+    }
+
+    .text{
+        display: block;
+    }
+
+    .cart {
+        margin-left: 10px;
+        width: 380px;
+        
+    }
+
+    p {
+        font-size: 10px;
+    }
+    .get {
+        font-size: 13px;
+    }
+    .pro {
+        width: 100px;
+        height: 30px;
+        font-size: 6px;
+    }
+
+
+}
